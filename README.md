@@ -40,8 +40,9 @@ Amazed requires the following external executables, which are **not included** i
 
 - [yt-dlp](https://github.com/yt-dlp/yt-dlp/releases) — Handles media downloads.
 - [FFmpeg](https://github.com/BtbN/FFmpeg-Builds/releases) — Handles media processing and conversion. Amazed requires `ffmpeg.exe` and `ffprobe.exe`, which can be found inside `ffmpeg-master-latest-win64-gpl.zip`.
+- [Deno](https://github.com/denoland/deno/releases) — Provides the JavaScript runtime required for certain media extraction features.
 
-Those three files must be placed in the app folder.
+All four files must be placed in the app folder.
 
 The release zip file also includes a `README.txt` setup guide that details these instructions.
 
@@ -106,7 +107,7 @@ Amazed uses external tools maintained by other projects. It is not affiliated wi
 
 Amazed es un programa ligero, minimalista y portable para descargar contenido multimedia en Windows.
 
-Está desarrollado con Python y CustomTkinter. Ofrece una interfaz gráfica para [yt-dlp](https://github.com/yt-dlp/yt-dlp), facilitando las descargas sin necesidad de utilizar una consola comandos.
+Está desarrollado con Python y CustomTkinter. Ofrece una interfaz gráfica para [yt-dlp](https://github.com/yt-dlp/yt-dlp), facilitando las descargas sin necesidad de utilizar una consola de comandos.
 
 ### Capturas de pantalla
 
@@ -140,8 +141,9 @@ Amazed necesita los siguientes ejecutables externos, que **no están incluidos**
 
 - [yt-dlp](https://github.com/yt-dlp/yt-dlp/releases) — Gestiona las descargas de medios.
 - [FFmpeg](https://github.com/BtbN/FFmpeg-Builds/releases) — Se encarga del procesamiento y la conversión de medios. Amazed necesita `ffmpeg.exe` y `ffprobe.exe`, que se encuentran dentro del archivo llamado `ffmpeg-master-latest-win64-gpl.zip`.
+- [Deno](https://github.com/denoland/deno/releases) — Proporciona el entorno de ejecución de JavaScript necesario para ciertas funciones de extracción de contenido multimedia.
 
-Esos tres archivos deben ser colocados en la carpeta del programa.
+Los cuatro archivos deben colocarse en la carpeta del programa.
 
 El archivo zip de la publicación también incluye una guía `README.txt` que detalla estas instrucciones.
 
