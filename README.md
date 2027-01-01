@@ -28,11 +28,13 @@ It is built with Python and CustomTkinter. It provides a graphical interface for
     - Video Best Quality
 
 - **Portable:** Amazed is a portable application. Simply extract the ZIP file and place the required tools alongside the executable.
-- **yt-dlp updater:** Check for and install yt-dlp updates from within the application.
+- **Download sections:** Select a start time, an end time, or both to download a specific part of the media instead of the entire content.
 - **Custom download location:** Choose where downloaded files are saved.
 - **Download cancellation:** Cancel an active download.
 - **Long-download warning:** Shows a warning after two minutes of continuous downloading, then every five minutes, with the option to continue or stop.
 - **Metadata and subtitles:** Supports embedding metadata, thumbnails, chapters and subtitles where available.
+- **yt-dlp updater:** Check for and install yt-dlp updates from within the application.
+- **Deno updater:** Check for and install Deno updates directly from the application.
 
 ### Requirements
 
@@ -84,7 +86,7 @@ python amazed.py
 **5. Build the executable**
 
 ```powershell
-python -m PyInstaller --noconsole --onefile --icon="assets/icono.ico" --add-data "assets/icono.ico;." amazed.py
+python -m PyInstaller --noconfirm --clean --noconsole --onefile --name "Amazed" --icon="assets/icono.ico" --add-data "assets/icono.ico;." amazed.py
 ```
 
 The executable will be created in the `dist` folder. The external tools `yt-dlp.exe`, `ffmpeg.exe` and `ffprobe.exe` are still required alongside the built executable for normal use.
@@ -99,7 +101,7 @@ The Amazed source code is licensed under the [MIT License](LICENSE).
 
 The **Amazed name and logo are not covered by the MIT License** and are reserved by the author.
 
-Amazed uses external tools maintained by other projects. It is not affiliated with or endorsed by the yt-dlp or FFmpeg projects.
+Amazed uses external tools maintained by other projects. It is not affiliated with or endorsed by the yt-dlp, FFmpeg or Deno projects.
 
 ---
 
@@ -129,11 +131,13 @@ Está desarrollado con Python y CustomTkinter. Ofrece una interfaz gráfica para
     - Video Mejor Calidad
 
 - **Portable:** Amazed es un programa portable. Simplemente extraé el archivo ZIP y colocá las herramientas necesarias junto al ejecutable.
-- **Actualizador de yt-dlp:** Permite comprobar e instalar actualizaciones desde la propia aplicación.
+- **Descarga por intervalos:** Elegí un tiempo de inicio, uno de finalización o ambos para descargar una sección específica del contenido en lugar del material completo.
 - **Ubicación de descarga personalizada:** Elegí dónde guardar los archivos descargados.
 - **Cancelación de descargas:** Cancelá una descarga en curso.
 - **Aviso por descargas prolongadas:** Muestra un aviso después de dos minutos de descarga continua y luego cada cinco minutos, con la opción de continuar o detener la descarga.
 - **Metadatos y subtítulos:** Permite incrustar metadatos, miniaturas, capítulos y subtítulos cuando están disponibles.
+- **Actualizador de yt-dlp:** Permite comprobar e instalar actualizaciones desde la propia aplicación.
+- **Actualizador de Deno:** Permite comprobar e instalar actualizaciones de Deno directamente desde el programa.
 
 ### Requisitos
 
@@ -185,7 +189,7 @@ python amazed.py
 **5. Compilar el ejecutable**
 
 ```powershell
-python -m PyInstaller --noconsole --onefile --icon="assets/icono.ico" --add-data "assets/icono.ico;." amazed.py
+python -m PyInstaller --noconfirm --clean --noconsole --onefile --name "Amazed" --icon="assets/icono.ico" --add-data "assets/icono.ico;." amazed.py
 ```
 
 El ejecutable se creará en la carpeta `dist`. Para utilizarlo normalmente, también necesitarás los archivos externos `yt-dlp.exe`, `ffmpeg.exe` y `ffprobe.exe` junto al ejecutable compilado.
@@ -200,4 +204,4 @@ El código fuente de Amazed está bajo la [Licencia MIT](LICENSE).
 
 El **nombre y el logotipo de Amazed no están cubiertos por la Licencia MIT** y están reservados por su autor.
 
-Amazed utiliza herramientas externas mantenidas por otros proyectos. No está afiliado ni cuenta con el respaldo de los proyectos yt-dlp o FFmpeg.
+Amazed utiliza herramientas externas mantenidas por otros proyectos. No está afiliado ni cuenta con el respaldo de los proyectos yt-dlp, FFmpeg o Deno.
